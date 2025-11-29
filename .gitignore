@@ -1,0 +1,18 @@
+# --- SEGURIDAD (CRÍTICO) ---
+*.json
+*.json:Zone.Identifier
+.env
+
+# --- BASURA DE PYTHON (Entorno Virtual) ---
+# Sin barra al final para atrapar symlinks y carpetas
+lib64
+lib
+bin
+include
+share
+pyvenv.cfg
+__pycache__
+__pycache__/
+
+# --- DATOS TEMPORALES ---
+staging/
